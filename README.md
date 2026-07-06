@@ -5,8 +5,7 @@ A Deep Learning-based **Sentiment Analysis** web application built using **PyTor
 ---
 
 ## 🚀 Live Demo
-
-> Add your Streamlit deployment link here after deployment.
+https://rnnsentiment-analysis.streamlit.app
 
 ---
 
